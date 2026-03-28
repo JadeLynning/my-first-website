@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>我的第一個網站</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      font-family: sans-serif;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #e94560;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #888;
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      background: #e94560;
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 60px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px 24px;
+      width: 260px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .card .icon { font-size: 40px; margin-bottom: 16px; }
+    .card h2 { font-size: 20px; margin-bottom: 10px; color: #1a1a2e; }
+    .card p { font-size: 15px; color: #888; line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+  <h1>我要開始寫網站了 🚀</h1>
+  <p class="subtitle">今天是我學習寫網站的第一天</p>
+  <div class="badge">今天我靠著Claude的教學開始學習</div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📅</div>
+      <h2>第幾天</h2>
+      <p>今天是第 1 天<br>目標是 55 天做出產品<br>更短的時間更好</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛠️</div>
+      <h2>學習工具</h2>
+      <p>VS Code<br>HTML / CSS<br>Claude AI<br>AI<br>Python</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h2>目標</h2>
+      <p>做出能真正上線<br>並給客戶看的目錄網站</p>
+    </div>
+  </div>
+
+</body>
+</html>
